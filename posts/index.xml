@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>文章 on 一条闲鱼</title>
+    <link>https://lesx.top/posts/</link>
+    <description>Recent content in 文章 on 一条闲鱼</description>
+    <image>
+      <title>一条闲鱼</title>
+      <url>https://lesx.top/images/papermod-cover.png</url>
+      <link>https://lesx.top/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <copyright>2026 一条闲鱼</copyright>
+    <lastBuildDate>Sat, 25 Jul 2026 23:16:12 +0800</lastBuildDate>
+    <atom:link href="https://lesx.top/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>小小的我影评</title>
+      <link>https://lesx.top/p/fdeba4a5/</link>
+      <pubDate>Sat, 25 Jul 2026 23:16:12 +0800</pubDate>
+      <guid>https://lesx.top/p/fdeba4a5/</guid>
+      <description>四字的演技真是不错</description>
+    </item>
+    <item>
+      <title>2025-12月小结</title>
+      <link>https://lesx.top/p/45b9cacb/</link>
+      <pubDate>Mon, 15 Dec 2025 20:29:09 +0800</pubDate>
+      <guid>https://lesx.top/p/45b9cacb/</guid>
+      <description>接近一个半月没有打开电脑，我都快忘记博客文件的存放路径了。</description>
+    </item>
+    <item>
+      <title>我使用的自部署服务</title>
+      <link>https://lesx.top/p/a4db49f5/</link>
+      <pubDate>Sun, 14 Sep 2025 22:41:10 +0800</pubDate>
+      <guid>https://lesx.top/p/a4db49f5/</guid>
+      <description>赞美开源、赞美docker</description>
+    </item>
+    <item>
+      <title>利用Gemini实现pot-App插件开发</title>
+      <link>https://lesx.top/p/c6ded1a6/</link>
+      <pubDate>Tue, 12 Aug 2025 22:29:12 +0800</pubDate>
+      <guid>https://lesx.top/p/c6ded1a6/</guid>
+      <description>借 Gemini 给 Pot 写个生词本插件，把划词翻译的生词直接导进墨墨背单词。</description>
+    </item>
+    <item>
+      <title>从keepass迁移到bitwarden</title>
+      <link>https://lesx.top/p/b87d8224/</link>
+      <pubDate>Fri, 15 Dec 2023 00:17:06 +0800</pubDate>
+      <guid>https://lesx.top/p/b87d8224/</guid>
+      <description>受够了 keepass 同步不及时，在闲置 VPS 上自部署 Bitwarden，然后把数据迁过去。</description>
+    </item>
+    <item>
+      <title>小米11刷入MIUI.EU</title>
+      <link>https://lesx.top/p/743b0d87/</link>
+      <pubDate>Thu, 10 Aug 2023 21:58:06 +0800</pubDate>
+      <guid>https://lesx.top/p/743b0d87/</guid>
+      <description>给主力机小米11刷入 MIUI.EU，从数据备份到解锁刷机的完整记录。</description>
+    </item>
+    <item>
+      <title>就算生离死别了，我们还是兄弟</title>
+      <link>https://lesx.top/p/bb5efac6/</link>
+      <pubDate>Sat, 05 Aug 2023 22:27:36 +0800</pubDate>
+      <guid>https://lesx.top/p/bb5efac6/</guid>
+      <description>花了一个月才读完余华的《兄弟》，记下读完时的一些想法。</description>
+    </item>
+    <item>
+      <title>简单实现文章自动化部署</title>
+      <link>https://lesx.top/p/automated-deployment/</link>
+      <pubDate>Sun, 23 Jul 2023 16:51:28 +0800</pubDate>
+      <guid>https://lesx.top/p/automated-deployment/</guid>
+      <description>用 Quicker 动作和一段 .bat 脚本，把 hugo、git add/commit/push 合成一步发布。</description>
+    </item>
+    <item>
+      <title>更换字体「霞鹜文楷」</title>
+      <link>https://lesx.top/p/lxgw-wenkai/</link>
+      <pubDate>Fri, 21 Jul 2023 18:44:23 +0800</pubDate>
+      <guid>https://lesx.top/p/lxgw-wenkai/</guid>
+      <description>跟着教程把博客字体换成霞鹜文楷，以及中间踩到的子模块的坑。</description>
+    </item>
+    <item>
+      <title>小米8折腾记录</title>
+      <link>https://lesx.top/p/mi8/</link>
+      <pubDate>Thu, 13 Apr 2023 12:34:10 +0800</pubDate>
+      <guid>https://lesx.top/p/mi8/</guid>
+      <description>寒假折腾小米8：解锁、刷入 TWRP，为之后的类原生系统做准备。</description>
+    </item>
+    <item>
+      <title>2022年终总结</title>
+      <link>https://lesx.top/p/b177efa9/</link>
+      <pubDate>Fri, 13 Jan 2023 12:33:58 +0800</pubDate>
+      <guid>https://lesx.top/p/b177efa9/</guid>
+      <description>跟风友邻写的 2022 年终总结：博客、疫情、错失奖学金、单片机，还有《中国奇谭》。</description>
+    </item>
+    <item>
+      <title>第一篇博客</title>
+      <link>https://lesx.top/p/hello-blog/</link>
+      <pubDate>Fri, 11 Nov 2022 10:34:55 +0800</pubDate>
+      <guid>https://lesx.top/p/hello-blog/</guid>
+      <description>想搭一个自己的博客</description>
+    </item>
+  </channel>
+</rss>
