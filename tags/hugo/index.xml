@@ -12,96 +12,21 @@
     <generator>Hugo</generator>
     <language>zh-CN</language>
     <copyright>2026 一条闲鱼</copyright>
+    <lastBuildDate>Sun, 23 Jul 2023 16:51:28 +0800</lastBuildDate>
     <atom:link href="https://lesx.top/tags/hugo/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title></title>
-      <link>https://lesx.top/p/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lesx.top/p/</guid>
-      <description>&lt;p&gt;title: &amp;ldquo;简单实现文章自动化部署&amp;rdquo;
-date: 2023-07-23T16:51:28+08:00
-slug: &amp;ldquo;Automated Deployment&amp;rdquo;
-cover:
-image: &amp;ldquo;/covers/automated-deployment.jpg&amp;rdquo;
-alt: &amp;ldquo;简单实现文章自动化部署&amp;rdquo;
-categories:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;技术
-summary: &amp;ldquo;用 Quicker 动作和一段 .bat 脚本，把 hugo、git add/commit/push 合成一步发布。&amp;rdquo;
-tags:&lt;/li&gt;
-&lt;li&gt;Hugo&lt;/li&gt;
-&lt;li&gt;效率工具&lt;/li&gt;
-&lt;li&gt;自动化&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h3 id=&#34;quicker&#34;&gt;「Quicker」&lt;/h3&gt;
-&lt;p&gt;我发现使用hugo构建的博客要发布文章需要经过以下几个步骤&lt;/p&gt;
-&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;hugo new post/test.md
-打开test.md编辑文章
-hugo    生成静态网站文件
-git add . 将更改添加到暂存区
-git commit -m 将暂存区添加到版本库
-git push 将本地的提交推送到远程仓库
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;这实在太麻烦了，我想有没有工具能简化这个步骤，省略输入代码的过程，然后想到「Quicker」&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;「Quicker」 是一个通用的快捷操作工具，用于提高计算机用户的工作效率。它提供了一种简单的方式来创建自定义的快捷操作，以便快速执行常见的任务或操作。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;之前有使用「Quicker」实现浏览器外划词翻译，详情看&lt;a href=&#34;https://saladict.crimx.com/native.html&#34;&gt;这篇文章&lt;/a&gt;，本来想自己设计一个流程，在「Quicker」的动作库中搜索后发现已经有人分享了&lt;a href=&#34;https://getquicker.net/Sharedaction?code=6d5ed8b0-1549-4ae4-7bba-08db42e60514&#34;&gt;类似的操作&lt;/a&gt;，遂白嫖&lt;/p&gt;
-&lt;figure class=&#34;post-figure&#34;&gt;
-  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/Quicker1.webp&#34; data-gallery=&#34;post-Hugo构建发布自动化&#34; data-description=&#34;Quicker 动作步骤列表&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
-    &lt;img src=&#34;https://r2-img.lesx.top/Quicker1.webp&#34; alt=&#34;Quicker 动作步骤列表&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
-  &lt;/a&gt;
-&lt;/figure&gt;
-&lt;p&gt;这是下载的动作，但是本地实验后发现这个动作没有&lt;code&gt;hugo&lt;/code&gt;和&lt;code&gt;git add .&lt;/code&gt;命令，于是针对自己情况对原动作作了修改&lt;/p&gt;
-&lt;figure class=&#34;post-figure&#34;&gt;
-  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/quicker2.webp&#34; data-gallery=&#34;post-Hugo构建发布自动化&#34; data-description=&#34;修改后的 Quicker 动作与路径设置&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
-    &lt;img src=&#34;https://r2-img.lesx.top/quicker2.webp&#34; alt=&#34;修改后的 Quicker 动作与路径设置&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
-  &lt;/a&gt;
-&lt;/figure&gt;
-&lt;p&gt;这是修改后的动作，要运用到自己博客，只需要将框选路径换成自己文章的位置，⚠️第二个框的路径在文章根目录的上级目录&lt;/p&gt;</description>
+      <title>简单实现文章自动化部署</title>
+      <link>https://lesx.top/p/automated-deployment/</link>
+      <pubDate>Sun, 23 Jul 2023 16:51:28 +0800</pubDate>
+      <guid>https://lesx.top/p/automated-deployment/</guid>
+      <description>用 Quicker 动作和一段 .bat 脚本，把 hugo、git add/commit/push 合成一步发布。</description>
     </item>
     <item>
-      <title></title>
-      <link>https://lesx.top/p/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lesx.top/p/</guid>
-      <description>&lt;p&gt;title: &amp;ldquo;更换字体「霞鹜文楷」&amp;rdquo;
-date: 2023-07-21T18:44:23+08:00
-slug: &amp;ldquo;LXGW WenKai&amp;rdquo;
-cover:
-image: &amp;ldquo;/covers/lxgw-wenkai.jpg&amp;rdquo;
-alt: &amp;ldquo;更换字体「霞鹜文楷」&amp;rdquo;
-categories:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;技术
-summary: &amp;ldquo;跟着教程把博客字体换成霞鹜文楷，以及中间踩到的子模块的坑。&amp;rdquo;
-tags:&lt;/li&gt;
-&lt;li&gt;博客&lt;/li&gt;
-&lt;li&gt;字体&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;霞鹜文楷&#34;&gt;「霞鹜文楷」&lt;/h2&gt;
-&lt;figure class=&#34;post-figure&#34;&gt;
-  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/wenkai-1.webp&#34; data-gallery=&#34;post-更换博客字体为霞鹜文楷&#34; data-description=&#34;「霞鹜文楷」字体样张&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
-    &lt;img src=&#34;https://r2-img.lesx.top/wenkai-1.webp&#34; alt=&#34;「霞鹜文楷」字体样张&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
-  &lt;/a&gt;
-&lt;/figure&gt;
-&lt;p&gt;看到别人博客换了字体，超级好看，我也要😊！！&lt;/p&gt;
-&lt;p&gt;项目地址：&lt;a href=&#34;https://github.com/lxgw/LxgwWenKai&#34;&gt;https://github.com/lxgw/LxgwWenKai&lt;/a&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;「霞鹜文楷」是一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;这是使用的是&lt;a href=&#34;https://moyu.ee/p/hugo-stack/#%E5%AD%97%E4%BD%93%E8%B0%83%E6%95%B4&#34;&gt;墨语&lt;/a&gt;提供的教程，在配置的过程中我遇到了一些问题，感谢博主的热心解答🎉&lt;/p&gt;
-&lt;p&gt;我的博客是部署在GitHub上，由于博客的主题文件是使用&lt;a href=&#34;https://github.com/CaiJimmy/hugo-theme-stack&#34;&gt;hugo-theme-stack&lt;/a&gt;仓库作为博客的子模块，&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;根据主题stack的document说明:&lt;/p&gt;
-&lt;p&gt;If you installed the theme through Git / Git submodule, you can modify the theme file directly and see the changes in your local site.&lt;/p&gt;
-&lt;p&gt;However, &lt;strong&gt;you can not commit and push the changes directly&lt;/strong&gt; since you don&amp;rsquo;t have the permission to push to the theme repository.&lt;/p&gt;
-&lt;p&gt;You need to &lt;strong&gt;fork&lt;/strong&gt; the theme repository and push your changes to your forked repository (change submodule&amp;rsquo;s repository url). Then, you can commit those changes to your site repository.&lt;/p&gt;
-&lt;p&gt;如果你通过 Git/Git 子模块安装了主题，可以直接修改主题文件，在本地站点中查看更改。&lt;/p&gt;
-&lt;p&gt;但是，&lt;strong&gt;您无法直接提交和推送更改&lt;/strong&gt;，因为您没有推送到主题存储库的权限。&lt;/p&gt;
-&lt;p&gt;您需要&lt;strong&gt;fork&lt;/strong&gt;主题存储库并将更改推送到分支存储库（更改子模块的存储库 URL）。然后，您可以将这些更改提交到站点存储库。&lt;/p&gt;
-&lt;/blockquote&gt;</description>
+      <title>更换字体「霞鹜文楷」</title>
+      <link>https://lesx.top/p/lxgw-wenkai/</link>
+      <pubDate>Fri, 21 Jul 2023 18:44:23 +0800</pubDate>
+      <guid>https://lesx.top/p/lxgw-wenkai/</guid>
+      <description>跟着教程把博客字体换成霞鹜文楷，以及中间踩到的子模块的坑。</description>
     </item>
   </channel>
 </rss>
