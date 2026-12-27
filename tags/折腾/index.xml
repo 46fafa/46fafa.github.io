@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>折腾 on 一条闲鱼</title>
+    <link>https://lesx.top/tags/%E6%8A%98%E8%85%BE/</link>
+    <description>Recent content in 折腾 on 一条闲鱼</description>
+    <image>
+      <title>一条闲鱼</title>
+      <url>https://lesx.top/images/papermod-cover.png</url>
+      <link>https://lesx.top/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <copyright>2026 一条闲鱼</copyright>
+    <atom:link href="https://lesx.top/tags/%E6%8A%98%E8%85%BE/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: 我使用的自部署服务
+slug: a4db49f5
+date: 2025-09-14T22:41:10+08:00
+draft: false
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;技术
+description: 赞美开源、赞美docker
+summary: &amp;ldquo;赞美开源、赞美docker&amp;rdquo;
+cover:
+image: &amp;ldquo;/covers/a4db49f5.jpg&amp;rdquo;
+alt: &amp;ldquo;我使用的自部署服务&amp;rdquo;
+tags:&lt;/li&gt;
+&lt;li&gt;自部署&lt;/li&gt;
+&lt;li&gt;Docker&lt;/li&gt;
+&lt;li&gt;开源&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2025/09/fca726.webp&#34; data-gallery=&#34;post-9月-最近折腾了啥&#34; data-description=&#34;Docker 标志&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2025/09/fca726.webp&#34; alt=&#34;Docker 标志&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;bitwardenvaultwarden&#34;&gt;Bitwarden(Vaultwarden)&lt;/h2&gt;
+&lt;p&gt;Vaultwarden(以下简称vm)是替代的Bitwarden客户端API服务器实现，用Rust编写，与官方 Bitwarden 客户端兼容，基本官方提供的服务都能使用。得益于官方提供的多端服务，配合自部署服务可以实现密码在iOS、Android、PC、iPad多端实时同步，支持密码生成、2FA等服务，其余的功能我暂时没用上。
+之前我使用过keepass，相比而言我觉得vw的同步更及时，填充功能更好用，&lt;del&gt;颜值更高&lt;/del&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2025/09/2af5c0.webp&#34; data-gallery=&#34;post-9月-最近折腾了啥&#34; data-description=&#34;Bitwarden 手机端密码生成器&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2025/09/2af5c0.webp&#34; alt=&#34;Bitwarden 手机端密码生成器&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;h2 id=&#34;umami&#34;&gt;umami&lt;/h2&gt;
+&lt;p&gt;Umami 是一款开源的、以隐私为中心的网站统计工具，本站也是使用umami作为访问量统计工具，&lt;del&gt;虽然也没几个访问量&lt;/del&gt;，本身的追踪脚本非常轻量，仅2kb，还支持访客分析，对于想要知晓本站访问量的bloger是一款很棒的工具。
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2025/09/43b827.webp&#34; data-gallery=&#34;post-9月-最近折腾了啥&#34; data-description=&#34;Umami 网站访问统计面板&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2025/09/43b827.webp&#34; alt=&#34;Umami 网站访问统计面板&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;h2 id=&#34;linkwarden&#34;&gt;linkwarden&lt;/h2&gt;
+&lt;p&gt;这是一个书签管理工具，我常用来收藏阅读的优秀的博客、教程等内容，防止找不到，支持浏览器插件、iPhone快捷方式添加收藏，可以将收藏的内容保存成PDF，防止内容被和谐找不到，尤其在中文互联网，不知道文章就触发了什么违禁词导致的违规下架。
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2025/09/405ca4.webp&#34; data-gallery=&#34;post-9月-最近折腾了啥&#34; data-description=&#34;Linkwarden 书签管理界面&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2025/09/405ca4.webp&#34; alt=&#34;Linkwarden 书签管理界面&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;h2 id=&#34;piclist-core&#34;&gt;Piclist-core&lt;/h2&gt;
+&lt;p&gt;Piclist是著名图床工具picgo的衍生版本，Piclist-core可以部署在服务器上通过接口调用上传图片，配合obsidian的插件Image auto upload即可实现在obsidian中插入图片时自动上传，不用额外复制插入。
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2025/09/8241f0.webp&#34; data-gallery=&#34;post-9月-最近折腾了啥&#34; data-description=&#34;picgo-server 使用说明文档&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2025/09/8241f0.webp&#34; alt=&#34;picgo-server 使用说明文档&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

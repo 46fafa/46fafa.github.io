@@ -12,70 +12,14 @@
     <generator>Hugo</generator>
     <language>zh-CN</language>
     <copyright>2026 一条闲鱼</copyright>
-    <lastBuildDate>Sat, 25 Jul 2026 23:16:12 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Aug 2023 21:58:06 +0800</lastBuildDate>
     <atom:link href="https://lesx.top/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>小小的我影评</title>
-      <link>https://lesx.top/p/fdeba4a5/</link>
-      <pubDate>Sat, 25 Jul 2026 23:16:12 +0800</pubDate>
-      <guid>https://lesx.top/p/fdeba4a5/</guid>
-      <description>四字的演技真是不错</description>
-    </item>
-    <item>
-      <title>2025-12月小结</title>
-      <link>https://lesx.top/p/45b9cacb/</link>
-      <pubDate>Mon, 15 Dec 2025 20:29:09 +0800</pubDate>
-      <guid>https://lesx.top/p/45b9cacb/</guid>
-      <description>接近一个半月没有打开电脑，我都快忘记博客文件的存放路径了。</description>
-    </item>
-    <item>
-      <title>我使用的自部署服务</title>
-      <link>https://lesx.top/p/a4db49f5/</link>
-      <pubDate>Sun, 14 Sep 2025 22:41:10 +0800</pubDate>
-      <guid>https://lesx.top/p/a4db49f5/</guid>
-      <description>赞美开源、赞美docker</description>
-    </item>
-    <item>
-      <title>利用Gemini实现pot-App插件开发</title>
-      <link>https://lesx.top/p/c6ded1a6/</link>
-      <pubDate>Tue, 12 Aug 2025 22:29:12 +0800</pubDate>
-      <guid>https://lesx.top/p/c6ded1a6/</guid>
-      <description>借 Gemini 给 Pot 写个生词本插件，把划词翻译的生词直接导进墨墨背单词。</description>
-    </item>
-    <item>
-      <title>从keepass迁移到bitwarden</title>
-      <link>https://lesx.top/p/b87d8224/</link>
-      <pubDate>Fri, 15 Dec 2023 00:17:06 +0800</pubDate>
-      <guid>https://lesx.top/p/b87d8224/</guid>
-      <description>受够了 keepass 同步不及时，在闲置 VPS 上自部署 Bitwarden，然后把数据迁过去。</description>
-    </item>
     <item>
       <title>小米11刷入MIUI.EU</title>
       <link>https://lesx.top/p/743b0d87/</link>
       <pubDate>Thu, 10 Aug 2023 21:58:06 +0800</pubDate>
       <guid>https://lesx.top/p/743b0d87/</guid>
       <description>给主力机小米11刷入 MIUI.EU，从数据备份到解锁刷机的完整记录。</description>
-    </item>
-    <item>
-      <title>就算生离死别了，我们还是兄弟</title>
-      <link>https://lesx.top/p/bb5efac6/</link>
-      <pubDate>Sat, 05 Aug 2023 22:27:36 +0800</pubDate>
-      <guid>https://lesx.top/p/bb5efac6/</guid>
-      <description>花了一个月才读完余华的《兄弟》，记下读完时的一些想法。</description>
-    </item>
-    <item>
-      <title>简单实现文章自动化部署</title>
-      <link>https://lesx.top/p/automated-deployment/</link>
-      <pubDate>Sun, 23 Jul 2023 16:51:28 +0800</pubDate>
-      <guid>https://lesx.top/p/automated-deployment/</guid>
-      <description>用 Quicker 动作和一段 .bat 脚本，把 hugo、git add/commit/push 合成一步发布。</description>
-    </item>
-    <item>
-      <title>更换字体「霞鹜文楷」</title>
-      <link>https://lesx.top/p/lxgw-wenkai/</link>
-      <pubDate>Fri, 21 Jul 2023 18:44:23 +0800</pubDate>
-      <guid>https://lesx.top/p/lxgw-wenkai/</guid>
-      <description>跟着教程把博客字体换成霞鹜文楷，以及中间踩到的子模块的坑。</description>
     </item>
     <item>
       <title>小米8折腾记录</title>
@@ -90,13 +34,6 @@
       <pubDate>Fri, 13 Jan 2023 12:33:58 +0800</pubDate>
       <guid>https://lesx.top/p/b177efa9/</guid>
       <description>跟风友邻写的 2022 年终总结：博客、疫情、错失奖学金、单片机，还有《中国奇谭》。</description>
-    </item>
-    <item>
-      <title>第一篇博客</title>
-      <link>https://lesx.top/p/hello-blog/</link>
-      <pubDate>Fri, 11 Nov 2022 10:34:55 +0800</pubDate>
-      <guid>https://lesx.top/p/hello-blog/</guid>
-      <description>想搭一个自己的博客</description>
     </item>
     <item>
       <title>关于</title>
@@ -114,6 +51,595 @@
 &lt;li&gt;2025-08:为文章内图片添加圆角边框&lt;/li&gt;
 &lt;li&gt;2023-07:调整利用CSS调整页面布局效果,调整友链样式为双栏&lt;/li&gt;
 &lt;li&gt;2022-11:迁移博客至&lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo&lt;/a&gt;，使用&lt;a href=&#34;https://github.com/CaiJimmy/hugo-theme-s&#34;&gt;hugo-theme-stack&lt;/a&gt;作为主题&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: 2025-12月小结
+slug: 45b9cacb
+cover:
+image: &amp;ldquo;/covers/45b9cacb.jpg&amp;rdquo;
+alt: &amp;ldquo;2025-12月小结&amp;rdquo;
+date: 2025-12-15T20:29:09+08:00
+draft: false
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;生活记录
+description: 接近一个半月没有打开电脑，我都快忘记博客文件的存放路径了。
+summary: &amp;ldquo;接近一个半月没有打开电脑，我都快忘记博客文件的存放路径了。&amp;rdquo;
+tags:&lt;/li&gt;
+&lt;li&gt;月度小结&lt;/li&gt;
+&lt;li&gt;工作&lt;/li&gt;
+&lt;li&gt;生活&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2025/12/4e2507.webp&#34; data-gallery=&#34;post-12月-冬季小结&#34; data-description=&#34;夕阳下雪山与湖面的倒影&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2025/12/4e2507.webp&#34; alt=&#34;夕阳下雪山与湖面的倒影&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;工作&#34;&gt;工作&lt;/h2&gt;
+&lt;p&gt;为了找工作，在简历上包装了一些智能体项目，最后也是成功入职了一家小公司。
+工作这段时间，很明显的感觉到了行业发展之迅速，刚开始的时候公司组织学习AgentScope,LightRAG,后面OpenClaw爆火又开始让大家上手学习，但是在实际项目中对于新技术的使用还是很谨慎，简单学了一些技术，项目中没用到又模糊了。
+这段时间对自己的职业规划有了一些思考，感觉自己并不喜欢程序员的工作，自己对新技术缺乏钻研精神，但如果不在这个岗位，后面又干什么呢，普通家庭也没办法躺平，对未来还是很迷茫~&lt;/p&gt;
+&lt;h2 id=&#34;影音&#34;&gt;影音&lt;/h2&gt;
+&lt;p&gt;以下为AI总结内容&lt;/p&gt;
+&lt;h3 id=&#34;总览&#34;&gt;总览&lt;/h3&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;类型&lt;/th&gt;
+					&lt;th&gt;数量&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;书籍&lt;/td&gt;
+					&lt;td&gt;&lt;strong&gt;5&lt;/strong&gt; 本&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;电影&lt;/td&gt;
+					&lt;td&gt;&lt;strong&gt;12&lt;/strong&gt; 部&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;剧集&lt;/td&gt;
+					&lt;td&gt;&lt;strong&gt;5&lt;/strong&gt; 部&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;整体来看，2025年你在国庆期间进入了一个&amp;quot;补课&amp;quot;爆发期，几乎每天都有一部电影或剧集；下半年读书节奏也明显加快（历史、文学、财商都有涉猎）。口味偏向有深度的国产/亚洲内容，对情节逻辑要求较高，碰到剧情混乱的作品会毫不留情打低分 😄&lt;/p&gt;
+&lt;h3 id=&#34;-书籍共-5-本&#34;&gt;📚 书籍（共 5 本）&lt;/h3&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;书名&lt;/th&gt;
+					&lt;th&gt;完成日期&lt;/th&gt;
+					&lt;th&gt;你的评分&lt;/th&gt;
+					&lt;th&gt;豆瓣评分&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;明朝那些事儿（增补版）&lt;/td&gt;
+					&lt;td&gt;10月07日&lt;/td&gt;
+					&lt;td&gt;⭐⭐⭐⭐⭐&lt;/td&gt;
+					&lt;td&gt;8.0&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;富爸爸穷爸爸&lt;/td&gt;
+					&lt;td&gt;09月03日&lt;/td&gt;
+					&lt;td&gt;⭐⭐⭐⭐&lt;/td&gt;
+					&lt;td&gt;7.9&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;黄金时代&lt;/td&gt;
+					&lt;td&gt;08月19日&lt;/td&gt;
+					&lt;td&gt;未评&lt;/td&gt;
+					&lt;td&gt;8.8&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;活着&lt;/td&gt;
+					&lt;td&gt;07月25日&lt;/td&gt;
+					&lt;td&gt;⭐⭐⭐⭐⭐&lt;/td&gt;
+					&lt;td&gt;9.2&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;食南之徒&lt;/td&gt;
+					&lt;td&gt;02月04日&lt;/td&gt;
+					&lt;td&gt;⭐⭐⭐&lt;/td&gt;
+					&lt;td&gt;7.4&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;小结&lt;/strong&gt;：以历史、文学为主，偏爱现实主义。《活着》是重读经典，《明朝那些事儿》花了不少时间。财商类读了《富爸爸穷爸爸》，对投资理财有了更清晰的认知。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: 我使用的自部署服务
+slug: a4db49f5
+date: 2025-09-14T22:41:10+08:00
+draft: false
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;技术
+description: 赞美开源、赞美docker
+summary: &amp;ldquo;赞美开源、赞美docker&amp;rdquo;
+cover:
+image: &amp;ldquo;/covers/a4db49f5.jpg&amp;rdquo;
+alt: &amp;ldquo;我使用的自部署服务&amp;rdquo;
+tags:&lt;/li&gt;
+&lt;li&gt;自部署&lt;/li&gt;
+&lt;li&gt;Docker&lt;/li&gt;
+&lt;li&gt;开源&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2025/09/fca726.webp&#34; data-gallery=&#34;post-9月-最近折腾了啥&#34; data-description=&#34;Docker 标志&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2025/09/fca726.webp&#34; alt=&#34;Docker 标志&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;bitwardenvaultwarden&#34;&gt;Bitwarden(Vaultwarden)&lt;/h2&gt;
+&lt;p&gt;Vaultwarden(以下简称vm)是替代的Bitwarden客户端API服务器实现，用Rust编写，与官方 Bitwarden 客户端兼容，基本官方提供的服务都能使用。得益于官方提供的多端服务，配合自部署服务可以实现密码在iOS、Android、PC、iPad多端实时同步，支持密码生成、2FA等服务，其余的功能我暂时没用上。
+之前我使用过keepass，相比而言我觉得vw的同步更及时，填充功能更好用，&lt;del&gt;颜值更高&lt;/del&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2025/09/2af5c0.webp&#34; data-gallery=&#34;post-9月-最近折腾了啥&#34; data-description=&#34;Bitwarden 手机端密码生成器&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2025/09/2af5c0.webp&#34; alt=&#34;Bitwarden 手机端密码生成器&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;h2 id=&#34;umami&#34;&gt;umami&lt;/h2&gt;
+&lt;p&gt;Umami 是一款开源的、以隐私为中心的网站统计工具，本站也是使用umami作为访问量统计工具，&lt;del&gt;虽然也没几个访问量&lt;/del&gt;，本身的追踪脚本非常轻量，仅2kb，还支持访客分析，对于想要知晓本站访问量的bloger是一款很棒的工具。
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2025/09/43b827.webp&#34; data-gallery=&#34;post-9月-最近折腾了啥&#34; data-description=&#34;Umami 网站访问统计面板&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2025/09/43b827.webp&#34; alt=&#34;Umami 网站访问统计面板&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;h2 id=&#34;linkwarden&#34;&gt;linkwarden&lt;/h2&gt;
+&lt;p&gt;这是一个书签管理工具，我常用来收藏阅读的优秀的博客、教程等内容，防止找不到，支持浏览器插件、iPhone快捷方式添加收藏，可以将收藏的内容保存成PDF，防止内容被和谐找不到，尤其在中文互联网，不知道文章就触发了什么违禁词导致的违规下架。
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2025/09/405ca4.webp&#34; data-gallery=&#34;post-9月-最近折腾了啥&#34; data-description=&#34;Linkwarden 书签管理界面&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2025/09/405ca4.webp&#34; alt=&#34;Linkwarden 书签管理界面&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;h2 id=&#34;piclist-core&#34;&gt;Piclist-core&lt;/h2&gt;
+&lt;p&gt;Piclist是著名图床工具picgo的衍生版本，Piclist-core可以部署在服务器上通过接口调用上传图片，配合obsidian的插件Image auto upload即可实现在obsidian中插入图片时自动上传，不用额外复制插入。
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2025/09/8241f0.webp&#34; data-gallery=&#34;post-9月-最近折腾了啥&#34; data-description=&#34;picgo-server 使用说明文档&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2025/09/8241f0.webp&#34; alt=&#34;picgo-server 使用说明文档&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: &amp;ldquo;简单实现文章自动化部署&amp;rdquo;
+date: 2023-07-23T16:51:28+08:00
+slug: &amp;ldquo;Automated Deployment&amp;rdquo;
+cover:
+image: &amp;ldquo;/covers/automated-deployment.jpg&amp;rdquo;
+alt: &amp;ldquo;简单实现文章自动化部署&amp;rdquo;
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;技术
+summary: &amp;ldquo;用 Quicker 动作和一段 .bat 脚本，把 hugo、git add/commit/push 合成一步发布。&amp;rdquo;
+tags:&lt;/li&gt;
+&lt;li&gt;Hugo&lt;/li&gt;
+&lt;li&gt;效率工具&lt;/li&gt;
+&lt;li&gt;自动化&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;quicker&#34;&gt;「Quicker」&lt;/h3&gt;
+&lt;p&gt;我发现使用hugo构建的博客要发布文章需要经过以下几个步骤&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;hugo new post/test.md
+打开test.md编辑文章
+hugo    生成静态网站文件
+git add . 将更改添加到暂存区
+git commit -m 将暂存区添加到版本库
+git push 将本地的提交推送到远程仓库
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;这实在太麻烦了，我想有没有工具能简化这个步骤，省略输入代码的过程，然后想到「Quicker」&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;「Quicker」 是一个通用的快捷操作工具，用于提高计算机用户的工作效率。它提供了一种简单的方式来创建自定义的快捷操作，以便快速执行常见的任务或操作。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;之前有使用「Quicker」实现浏览器外划词翻译，详情看&lt;a href=&#34;https://saladict.crimx.com/native.html&#34;&gt;这篇文章&lt;/a&gt;，本来想自己设计一个流程，在「Quicker」的动作库中搜索后发现已经有人分享了&lt;a href=&#34;https://getquicker.net/Sharedaction?code=6d5ed8b0-1549-4ae4-7bba-08db42e60514&#34;&gt;类似的操作&lt;/a&gt;，遂白嫖&lt;/p&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/Quicker1.webp&#34; data-gallery=&#34;post-Hugo构建发布自动化&#34; data-description=&#34;Quicker 动作步骤列表&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/Quicker1.webp&#34; alt=&#34;Quicker 动作步骤列表&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;p&gt;这是下载的动作，但是本地实验后发现这个动作没有&lt;code&gt;hugo&lt;/code&gt;和&lt;code&gt;git add .&lt;/code&gt;命令，于是针对自己情况对原动作作了修改&lt;/p&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/quicker2.webp&#34; data-gallery=&#34;post-Hugo构建发布自动化&#34; data-description=&#34;修改后的 Quicker 动作与路径设置&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/quicker2.webp&#34; alt=&#34;修改后的 Quicker 动作与路径设置&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;p&gt;这是修改后的动作，要运用到自己博客，只需要将框选路径换成自己文章的位置，⚠️第二个框的路径在文章根目录的上级目录&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: 利用Gemini实现pot-App插件开发
+slug: c6ded1a6
+cover:
+image: &amp;ldquo;/covers/c6ded1a6.jpg&amp;rdquo;
+alt: &amp;ldquo;利用Gemini实现pot-App插件开发&amp;rdquo;
+date: 2025-08-12T22:29:12+08:00
+draft: false
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;技术
+summary: &amp;ldquo;借 Gemini 给 Pot 写个生词本插件，把划词翻译的生词直接导进墨墨背单词。&amp;rdquo;
+tags:&lt;/li&gt;
+&lt;li&gt;Pot-App&lt;/li&gt;
+&lt;li&gt;插件开发&lt;/li&gt;
+&lt;li&gt;AI&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;p&gt;测试功能后本想把插件提交到官方插件仓库的，提交的时候才发现早有人实现这个功能了，只是作者还没处理合并请求🤣，在这里记录下这次开发&lt;del&gt;调教AI&lt;/del&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;pot-app&#34;&gt;Pot-app&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;https://pot-app.com/&#34;&gt;Pot&lt;/a&gt;是一个带有OCR功能的跨平台划词翻译软件，并且内置有插件系统，有丰富的官方插件，还可以自己开发插件，基本满足了我对翻译软件的需求。
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/20250816203934792.webp&#34; data-gallery=&#34;post-利用Gemini实现pot-App插件开发&#34; data-description=&#34;Pot 应用的服务设置界面&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/20250816203934792.webp&#34; alt=&#34;Pot 应用的服务设置界面&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;h2 id=&#34;开发&#34;&gt;&lt;del&gt;开发&lt;/del&gt;&lt;/h2&gt;
+&lt;p&gt;我平时使用&lt;a href=&#34;https://www.maimemo.com/&#34;&gt;墨墨背单词&lt;/a&gt;(以下简称墨墨)，在墨墨设置看见开放了API，于是想到写一个插件将Pot翻译的生词导入墨墨复习，翻看了Pot插件仓库提供的&lt;a href=&#34;https://github.com/pot-app/pot-app-collection-plugin-template&#34;&gt;生词本插件模板&lt;/a&gt;，插件结构比较简单&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;├── pot-app-collection-plugin-template
+│   ├── info.json
+│   └── main.js
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;虽然不懂JavaScript,还好有AI，直接把需求喂给AI，然后调教了几轮，很快就实现了功能，中途参考了&lt;a href=&#34;https://github.com/chriscurrycc/bob-plugin-maimemo-notebook&#34;&gt;bob-plugin-maimemo-notebook&lt;/a&gt;，最终实现的效果:
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/20250816221019200.webp&#34; data-gallery=&#34;post-利用Gemini实现pot-App插件开发&#34; data-description=&#34;Pot 的墨墨生词本插件设置面板&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/20250816221019200.webp&#34; alt=&#34;Pot 的墨墨生词本插件设置面板&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: &amp;ldquo;从keepass迁移到bitwarden&amp;rdquo;
+date: 2023-12-15T00:17:06+08:00
+slug: b87d8224
+cover:
+image: &amp;ldquo;/covers/b87d8224.jpg&amp;rdquo;
+alt: &amp;ldquo;从keepass迁移到bitwarden&amp;rdquo;
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;技术
+summary: &amp;ldquo;受够了 keepass 同步不及时，在闲置 VPS 上自部署 Bitwarden，然后把数据迁过去。&amp;rdquo;
+tags:&lt;/li&gt;
+&lt;li&gt;密码管理&lt;/li&gt;
+&lt;li&gt;Bitwarden&lt;/li&gt;
+&lt;li&gt;自部署&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;起因&#34;&gt;起因&lt;/h2&gt;
+&lt;p&gt;我之前的密码管理方案是keepass+OneDrive，keepass是一个开源免费的密码管理器，拥有全平台客户端，数据库&lt;code&gt;.kdbx&lt;/code&gt;文件存储在本地，通过云盘实现全平台数据同步，数据完全掌握在自己手中。但是在使用的过程中遇到一个问题——同步不及时。比如我在电脑上添加了一个密码，等一会在手机上想要填充这个密码却找不到，于是萌生了迁移的想法。&lt;/p&gt;
+&lt;p&gt;了解到Bitwarden支持自托管，刚好手里有一台闲置的VPS，于是决定自部署一个Bitwarden。官方版本对于服务器的要求较高。&lt;/p&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2023/bw.webp&#34; data-gallery=&#34;post-密码管理器&#34; data-description=&#34;Bitwarden 系统规格要求表格&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2023/bw.webp&#34; alt=&#34;Bitwarden 系统规格要求表格&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;p&gt;GitHub有大佬用rust重写了Bitwarden名为vaultwarden，对机器的要求更低，而且提供了Docker镜像，部署起来也比较方便。&lt;/p&gt;
+&lt;p&gt;vaultwarden：https://github.com/dani-garcia/vaultwarden&lt;/p&gt;
+&lt;h2 id=&#34;前置准备&#34;&gt;前置准备&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;一台闲置VPS&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;vaultwarden对于资源占用很低，各大厂商的入门机器就够用了。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;宝塔面板&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;我的建议是使用宝塔面板辅助管理，后面配置反向代理、SSL之类的也很方便。宝塔面板安装需要一台纯净的VPS，建议购买后立即安装(会用Nginx等配置的可以忽略)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;docker和docker-compose&lt;/li&gt;
+&lt;li&gt;一个有效域名(如果你不打算使用ip:端口访问的话)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;部署服务&#34;&gt;部署服务&lt;/h2&gt;
+&lt;h3 id=&#34;安装docker和docker-compose&#34;&gt;安装Docker和Docker-compose&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;docker -v
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;docker-compose -v
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;安装完毕后分别输入命令，如果输出版本信息说明安装成功。&lt;/p&gt;
+&lt;h3 id=&#34;设置域名dns&#34;&gt;设置域名DNS&lt;/h3&gt;
+&lt;p&gt;在你的域名管理处添加一条DNS记录，指向你服务器的ip地址&lt;/p&gt;
+&lt;h3 id=&#34;创建数据文件夹&#34;&gt;创建数据文件夹&lt;/h3&gt;
+&lt;p&gt;首先在你喜欢的位置创建一个文件夹，里面用来存放vaulwarden的数据文件，方便后期备份。我这里是在主目录下创建vaultwarden文件夹。&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;cd&lt;/span&gt; ~
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;mkdir vaultwarden &lt;span class=&#34;o&#34;&gt;&amp;amp;&amp;amp;&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;cd&lt;/span&gt; vaultwarden
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;创建docker-compose.yml文件&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;vim docker-compose.yml
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;打开文件后按&lt;code&gt;i&lt;/code&gt;进入输入模式，将下面内容写入&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;version: &lt;span class=&#34;s2&#34;&gt;&amp;#34;3&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;services:
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  vaultwarden:
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    image: vaultwarden/server:latest
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    container_name: vaultwarden  
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    restart: always
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    ports:
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#端口映射，可自行修改8080端口&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;      - &lt;span class=&#34;s2&#34;&gt;&amp;#34;6666:80&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;      - &lt;span class=&#34;s2&#34;&gt;&amp;#34;3012:3012&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    volumes:
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#映射目录位置，可选&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;      - ./bw-data:/data 
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#这里的目录可以换成你创建的目录，比如我的是~/vaultwarden&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    environment:
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#后台管理登陆密码&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;      - &lt;span class=&#34;nv&#34;&gt;ADMIN_TOKEN&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;Password
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#域名配置，刚才设置了DNS的域名&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;      - &lt;span class=&#34;nv&#34;&gt;DOMAIN&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;https://example.com
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#禁用显示密码提示&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;      - &lt;span class=&#34;nv&#34;&gt;SHOW_PASSWORD_HINT&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;false&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#是否开启注册，自用的话自己搭建好注册后改成false&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;      - &lt;span class=&#34;nv&#34;&gt;SIGNUPS_ALLOWED&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;false&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#启用WebSocket通知&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;      - &lt;span class=&#34;nv&#34;&gt;WEBSOCKET_ENABLED&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;true&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;#是否开启Web客户端&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;      - &lt;span class=&#34;nv&#34;&gt;WEB_VAULT_ENABLED&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;true&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;写入完毕后按&lt;code&gt;Esc&lt;/code&gt;,然后输入&lt;code&gt;:wq&lt;/code&gt;保存退出&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: &amp;ldquo;小小的我影评&amp;rdquo;
+slug: fdeba4a5
+cover:
+image: &amp;ldquo;/covers/fdeba4a5.jpg&amp;rdquo;
+alt: &amp;ldquo;小小的我影评&amp;rdquo;
+date: 2026-07-25T23:16:12+08:00
+draft: false
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;随想
+description: &amp;ldquo;四字的演技真是不错&amp;rdquo;
+summary: &amp;ldquo;四字的演技真是不错&amp;rdquo;
+tags:&lt;/li&gt;
+&lt;li&gt;影评&lt;/li&gt;
+&lt;li&gt;电影&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;影评&#34;&gt;影评&lt;/h2&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/2026/07/8cd173.webp&#34; data-gallery=&#34;post-小小的我影评&#34; data-description=&#34;《小小的我》剧照：病床前的母亲&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/2026/07/8cd173.webp&#34; alt=&#34;《小小的我》剧照：病床前的母亲&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;p&gt;​	能清晰感受到这部影片的创作初衷，导演想要真实、全面地展现脑瘫患者群体的真实生存状态，不只是身体上的行动不便，还有日常生存、个人情感、社会相处等全方位的困境，同时也刻画了残障患者家属常年背负的重压与煎熬，视角很真诚、也很有温度。&lt;/p&gt;
+&lt;p&gt;​	整部影片最大的亮点是四字的演技。他精准拿捏了脑瘫患者刘春和的肢体状态、神态细节与内心情绪，把主角笨拙、敏感、倔强又渴望被平视、渴望普通生活的心境演绎得淋漓尽致。&lt;/p&gt;
+&lt;p&gt;​	但抛开演员的表演加持，影片的剧情叙事可以说是乱七八糟，很多人物与桥段的设定让人难以理解，逻辑衔接不足。比如雅雅这个角色，我没看懂她的存在意义。影片铺垫了春和对她的懵懂好感与青春期悸动，但角色戏份和剧情作用模糊、落地空洞，尤其是片中刻意摸胸的情节，十分突兀，既没有推进人物情感，也没有深化主题，观感尴尬，不知道这段戏的目的是什么。&lt;/p&gt;
+&lt;p&gt;​	最戳我的一段是春和小时候躲进行李箱的片段。这段剧情直白地展现了真实的家庭困境：父母面对身患残疾的孩子，会有疲惫、崩溃、无力，甚至会短暂觉得春和是沉重的负担，有过挣扎与逃避的念头。但即便如此，家人最终还是扛起了所有压力，将他辛苦养大。没有刻意美化亲情，直面了家属的疲惫与矛盾。脑瘫患者的人生困境，从来不是一个人的孤军奋战，更是整个家庭的长期负重前行。&lt;/p&gt;
+&lt;p&gt;​	除此之外，电影的人物设定还有一处明显的bug。春和的父亲角色全程几乎没有存在感，自始至终没有和春和有过一句正面交流、没有任何互动戏份，人物形象完全空白。影片也没有任何剧情铺垫和字幕交代，让人分不清这个角色是否是春和的父亲，也完全看不懂这个角色存在的意义。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: &amp;ldquo;就算生离死别了，我们还是兄弟&amp;rdquo;
+date: 2023-08-05T22:27:36+08:00
+slug: bb5efac6
+cover:
+image: &amp;ldquo;/covers/bb5efac6.jpg&amp;rdquo;
+alt: &amp;ldquo;就算生离死别了，我们还是兄弟&amp;rdquo;
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;随想
+summary: &amp;ldquo;花了一个月才读完余华的《兄弟》，记下读完时的一些想法。&amp;rdquo;
+tags:&lt;/li&gt;
+&lt;li&gt;读书&lt;/li&gt;
+&lt;li&gt;余华&lt;/li&gt;
+&lt;li&gt;读后感&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;微信读书&#34;&gt;微信读书&lt;/h2&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/%e5%be%ae%e4%bf%a1%e8%af%bb%e4%b9%a6.webp&#34; data-gallery=&#34;post-就是生离死别了，我们还是兄弟&#34; data-description=&#34;微信读书累计阅读时长统计&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/%e5%be%ae%e4%bf%a1%e8%af%bb%e4%b9%a6.webp&#34; alt=&#34;微信读书累计阅读时长统计&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;p&gt;虽然放假后的空闲时间变多了，读书的效率却并没有提高许多，接近一个月才读完一本书，今天突然心血来潮，把书架里放了很久的《兄弟》读完了。&lt;/p&gt;
+&lt;p&gt;不记得在那里看到过这样句话，&lt;strong&gt;悲剧就是把美好的东西撕碎来看&lt;/strong&gt;。《兄弟》就是一个悲剧，余华老师就像是一个经验丰富的刽子手，细腻的笔触宛如凌迟般的酷刑一点点把人送入绝望，一如曾经看《活着》的感觉。&lt;/p&gt;
+&lt;h2 id=&#34;哀其不幸怒其不争&#34;&gt;哀其不幸，怒其不争&lt;/h2&gt;
+&lt;p&gt;文中最让我惋惜的角色是宋钢，他继承了宋凡平的聪明体贴，这也是林红选择他的原因，可是宋凡平还没来得及教他更多的道理就去世了，宋钢没有学会他父亲面对不幸时候的坚毅勇敢，他只学会了好好爱别人，没学会好好爱自己，他的性格是造成他最后不幸结局的主要问题。&lt;/p&gt;
+&lt;p&gt;但是却无法责怪他，他的所作所为都是在为林红，为他们的家考虑，当他伤痕累累的回到家乡，发现自己唯一的兄弟和自己最爱的妻子搞到一起，他也没有责怪他们任何一个人，连死了都不愿意毁坏李光头送给他的那副眼镜，他的死亡也像他活着那样谦卑。&lt;/p&gt;
+&lt;h2 id=&#34;人具有多面性&#34;&gt;人具有多面性&lt;/h2&gt;
+&lt;p&gt;李光头是最复杂的人物，他坚强乐观，机敏聪慧，忠诚义气，他无耻下流，背信弃义，冷酷无情，他身上的每一个优点和每一个缺点都被放大到极致，瑕不掩瑜，瑜不掩瑕，他是一个让读者在阅读的过程中不断讨厌又不断喜欢的一个角色。&lt;/p&gt;
+&lt;p&gt;李光头从小就展现出异于常人的能力&amp;ndash;对人性的把握，他从厕所偷窥被抓去游街，千夫所指，所有的男人和女人都唾弃他，女人唾弃他是感到害怕，担心被偷窥的人是自己，男人唾弃他是为了满足自身虚伪的道德感，如果他们有机会，他们或许也会做出同样的事，这点从书中的描写可以看出来。&lt;/p&gt;
+&lt;p&gt;李光头利用偷窥来的秘密和男人们交换，满足了男人们的欲望，也满足了自己的胃，这里他是为了自己。但是他为了让李兰能更舒服的到乡下， 用秘密交换来板车，摇椅，油布伞，舒舒服服的送李兰去乡下扫墓，这里他是为了李兰。&lt;/p&gt;
+&lt;p&gt;李光头的优点和缺点都很明显，但是可以确定的是， 他为了达成自己的目的可以不择手段，不在乎别人的感受。后面宋钢远走他乡打工，李光头知道林红是自己兄弟妻子的情况下，依然用揭幕的借口接走林红，强行和她发生关系，这里虽然也有林红半推半就的原因，但确实里李光头的强势让这一切发生。&lt;/p&gt;
+&lt;h2 id=&#34;就是生离死别了我们还是兄弟&#34;&gt;就是生离死别了，我们还是兄弟&lt;/h2&gt;
+&lt;p&gt;宋钢知道李光头和林红的事后，没有责怪他们任何人，留给他们的信中也没有流露出丝毫愤怒。但也许就是这样的性格，对家人的包容，让林红和李光头都肆无忌惮，没有考虑过这一切的后果&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;她觉得和李光头有这样的三个月应该足够了，等到宋钢回来后，她就会加倍地去爱护宋钢，她了解宋钢，这是世界上最善良的男人，不管她做了什么对不起宋钢的事，宋钢都会一如既往地爱着她。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;这句话不用多说，光看这里怒气值已经升至顶峰&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;这次做爱完了以后，他们从此不再做爱了。李光头挥着手说：“我就把你还给宋钢啦！”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;李光头觉得自己只是“借”宋钢的老婆，所以才会“还”，他前面对宋钢的行为，让人觉得他们真是兄弟，可是他后面做的事，兄弟这两个字又显得无比讽刺。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: 抖音热词
+date: 2023-03-13T12:34:30+08:00
+slug: shushu
+draft: true
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;随想
+tags:&lt;/li&gt;
+&lt;li&gt;热点&lt;/li&gt;
+&lt;li&gt;随笔&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;热点&#34;&gt;热点&lt;/h2&gt;
+&lt;p&gt;最近某音出现一个热点话题,大多是以”鼠鼠我呀…”开头,视频内容大多是表达作者对生活的烦恼,前途的担忧,主旋律都是失意,对未来的迷茫.&lt;/p&gt;
+&lt;p&gt;刷到过几个视频,作者都是高学历人才,其中有硕士博士,还看到一位教授,在这些博主的评论区,出现一些人评价博主”为赋新词强说愁”.&lt;/p&gt;
+&lt;h2 id=&#34;丑奴儿书博山道中壁&#34;&gt;《丑奴儿·书博山道中壁》&lt;/h2&gt;
+&lt;p&gt;这句诗的出自辛弃疾的《丑奴儿·书博山道中壁》&lt;a href=&#34;https://so.gushiwen.cn/mingju/juv_2efa3264f9c6.aspx&#34;&gt;来自古诗词网,全文复制粘贴&lt;/a&gt;]&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;《丑奴儿·书博山道中壁》&lt;/p&gt;
+&lt;p&gt;辛弃疾&lt;/p&gt;
+&lt;p&gt;少年不识愁滋味，爱上层楼。爱上层楼，为赋新词强说愁。
+而今识尽愁滋味，欲说还休。欲说还休，却道“天凉好个秋”！&lt;/p&gt;
+&lt;p&gt;译文
+人年轻的时候不懂忧愁的滋味，喜欢登高远望。喜欢登高远望，为了写出新词，没有愁而硬要说有愁。
+现在尝尽了忧愁的滋味，想说却说不出。想说却说不出，却说道：“好凉爽的一个秋天啊！”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;这句诗的大意就是年轻的时候没有愁为了写词硬说忧愁,这些评论者引用到这里应该是想表达这些博主本来没有烦恼,失意却为了用鼠鼠这个称谓强行说自己迷茫.&lt;del&gt;个人觉得还在指责他们蹭热点&lt;/del&gt;&lt;/p&gt;
+&lt;p&gt;那么,在什么样的视频底下没有出现这些评论呢,有表达生活艰难的,怀念亲人的,还有双非,专科等表达前途迷茫的这类视频下并没有出现类似的评论呢?&lt;/p&gt;
+&lt;p&gt;这些视频与上面提到的视频在内容,以及感情基调等方面差别不大,主要的差别是学历,换句话说,被讽刺的都是一些拥有高学历并表达了对未来迷茫的博主.&lt;/p&gt;
+&lt;p&gt;也就是说,评论者并不觉得这些高学历的博主不应该存在对未来的迷茫,他们未来应该尽是坦途,可是他们就不配拥有烦恼吗？就因为他们获得了超过大读书人的学历，就被剥夺了“拥有烦恼”的资格。&lt;/p&gt;
+&lt;p&gt;可能有的人只是想追求体面的活着,但是受限于某些原因无法实现,而有的人想跨越阶级,坚信读书改变命运,但是发现翻过一座山后还有山,永远也无法实现阶级的跨越,前者会有烦恼,后者也会有烦恼,这都没有问题，有问题的是本该同病相怜的人却在嘲笑群体中看上去体面的那一部分人。&lt;/p&gt;
+&lt;p&gt;这样为什么会被指责”为赋新词强说愁”.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: &amp;ldquo;更换字体「霞鹜文楷」&amp;rdquo;
+date: 2023-07-21T18:44:23+08:00
+slug: &amp;ldquo;LXGW WenKai&amp;rdquo;
+cover:
+image: &amp;ldquo;/covers/lxgw-wenkai.jpg&amp;rdquo;
+alt: &amp;ldquo;更换字体「霞鹜文楷」&amp;rdquo;
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;技术
+summary: &amp;ldquo;跟着教程把博客字体换成霞鹜文楷，以及中间踩到的子模块的坑。&amp;rdquo;
+tags:&lt;/li&gt;
+&lt;li&gt;博客&lt;/li&gt;
+&lt;li&gt;字体&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;霞鹜文楷&#34;&gt;「霞鹜文楷」&lt;/h2&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/wenkai-1.webp&#34; data-gallery=&#34;post-更换博客字体为霞鹜文楷&#34; data-description=&#34;「霞鹜文楷」字体样张&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/wenkai-1.webp&#34; alt=&#34;「霞鹜文楷」字体样张&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;p&gt;看到别人博客换了字体，超级好看，我也要😊！！&lt;/p&gt;
+&lt;p&gt;项目地址：&lt;a href=&#34;https://github.com/lxgw/LxgwWenKai&#34;&gt;https://github.com/lxgw/LxgwWenKai&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;「霞鹜文楷」是一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;这是使用的是&lt;a href=&#34;https://moyu.ee/p/hugo-stack/#%E5%AD%97%E4%BD%93%E8%B0%83%E6%95%B4&#34;&gt;墨语&lt;/a&gt;提供的教程，在配置的过程中我遇到了一些问题，感谢博主的热心解答🎉&lt;/p&gt;
+&lt;p&gt;我的博客是部署在GitHub上，由于博客的主题文件是使用&lt;a href=&#34;https://github.com/CaiJimmy/hugo-theme-stack&#34;&gt;hugo-theme-stack&lt;/a&gt;仓库作为博客的子模块，&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;根据主题stack的document说明:&lt;/p&gt;
+&lt;p&gt;If you installed the theme through Git / Git submodule, you can modify the theme file directly and see the changes in your local site.&lt;/p&gt;
+&lt;p&gt;However, &lt;strong&gt;you can not commit and push the changes directly&lt;/strong&gt; since you don&amp;rsquo;t have the permission to push to the theme repository.&lt;/p&gt;
+&lt;p&gt;You need to &lt;strong&gt;fork&lt;/strong&gt; the theme repository and push your changes to your forked repository (change submodule&amp;rsquo;s repository url). Then, you can commit those changes to your site repository.&lt;/p&gt;
+&lt;p&gt;如果你通过 Git/Git 子模块安装了主题，可以直接修改主题文件，在本地站点中查看更改。&lt;/p&gt;
+&lt;p&gt;但是，&lt;strong&gt;您无法直接提交和推送更改&lt;/strong&gt;，因为您没有推送到主题存储库的权限。&lt;/p&gt;
+&lt;p&gt;您需要&lt;strong&gt;fork&lt;/strong&gt;主题存储库并将更改推送到分支存储库（更改子模块的存储库 URL）。然后，您可以将这些更改提交到站点存储库。&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: 群体生活
+date: 2023-10-31T12:24:08+08:00
+slug: f667b5f7
+draft: true
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;随想
+tags:&lt;/li&gt;
+&lt;li&gt;生活&lt;/li&gt;
+&lt;li&gt;随想&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;谚语&#34;&gt;谚语&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;一个和尚挑水喝，两个和尚抬水喝，三个和尚没水喝。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;这是书上看的谚语，那时候没能理解这句话的意思，最近经历了一件事似乎感悟到一点真义。&lt;/p&gt;
+&lt;p&gt;大学住的是六人间，由于没有单独的洗衣机，每次洗衣服只能拿到公共洗衣房。悲催的是我们住在五楼，本该是公共洗衣房的区域被改成了露台，以至于想洗衣服只能提到四楼去。夏天一个人的衣服少，所以都是凑够几个人的衣服才提下去洗，这时候一般是大家自觉提衣服下去洗，刚开始还好，每个人还是挺自觉的，一般装够一桶就会提下去洗，也是那个人负责提回来。但自觉是经不起考验的，后来慢慢大家都懒得提下去，往往等到桶装不下了，才会提衣服下去洗。&lt;/p&gt;
+&lt;p&gt;用过公共洗衣机的都知道它的卫生条件有多差，有的人总喜欢把袜子，内衣裤都混在一起洗，大家都苦不堪言，而且反映上去也没有什么效果，所以我们寝室买了一台洗衣机放在宿舍。刚开始我们洗完了晾衣服的时候顺手会把其他舍友的衣服一起晾了，也是靠自觉，所以像前面说的那样也出现问题了，大家都变得不自觉，每次洗完了都不及时晾衣服，等到第二天洗衣服时发现头一天的还没晾起来，所以后来大家规定自己的衣服自己晾。&lt;/p&gt;
+&lt;h2 id=&#34;结论&#34;&gt;结论&lt;/h2&gt;
+&lt;p&gt;这件事让我有了一些思考：在群体活动中(大于两人)尤其不要将自身的事情寄托在其他人身上。但是组建家庭后是例外，为了组建家庭要多一些包容，但不能单方面包容，就像是两条不一样的腿走路，走不远的。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: &amp;ldquo;第一篇博客&amp;rdquo;
+date: 2022-11-11T10:34:55+08:00
+slug: &amp;ldquo;hello blog&amp;rdquo;
+cover:
+image: &amp;ldquo;/covers/hello-blog.jpg&amp;rdquo;
+alt: &amp;ldquo;第一篇博客&amp;rdquo;
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;生活记录
+summary: &amp;ldquo;想搭一个自己的博客&amp;rdquo;
+tags:&lt;/li&gt;
+&lt;li&gt;博客&lt;/li&gt;
+&lt;li&gt;建站&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;起因&#34;&gt;起因&lt;/h2&gt;
+&lt;p&gt;学校里某日，网上冲浪，偶然发现自己在用的&lt;a href=&#34;https://limestart.cn/&#34;&gt;青柠起始页&lt;/a&gt;作者&lt;a href=&#34;https://maorx.cn/&#34;&gt;毛若昕&lt;/a&gt;的博客逛了一圈,觉得很有意思,然后通过大佬的友链访问了许多大佬的博客,之后就有了自己搭建博客的想法, 但是由于懒惰🙄,一直没有动手.直到放假闲来无事,开始动手搭建自己的博客&lt;/p&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/1.png&#34; data-gallery=&#34;post-第一篇博客&#34; data-description=&#34;初版个人主页首屏「静水流深」&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/1.png&#34; alt=&#34;初版个人主页首屏「静水流深」&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;方案参考&#34;&gt;方案参考&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;视频教程&lt;/strong&gt;
+&lt;a href=&#34;https://www.bilibili.com/video/BV1qD4y1z783/?spm_id_from=333.337.search-card.all.click&amp;amp;vd_source=258020edca69c60087ab3235f74cfbbe&#34;&gt;爱扑bug的熊&lt;/a&gt; 和&lt;a href=&#34;https://www.bilibili.com/video/BV1G84y1B7NH/?spm_id_from=333.788&amp;amp;vd_source=258020edca69c60087ab3235f74cfbbe&#34;&gt;–Fomalhaut&lt;/a&gt;两位up主的视频&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;图文教程&lt;/strong&gt;
+其中&lt;strong&gt;hexo+github&lt;/strong&gt;部署步骤的图文教程参考&lt;a href=&#34;https://www.fomal.cc/posts/e593433d.html&#34;&gt;–Fomalhaut的博客&lt;/a&gt;
+netlify建站参考&lt;a href=&#34;https://blog.cuijiacai.com/blog-building/&#34;&gt;爱扑bug的熊的博客&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;效果图展示&#34;&gt;效果图展示&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;使用主题&lt;a href=&#34;https://github.com/theme-nexmoe/hexo-theme-nexmoe&#34;&gt;Nexmoe&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;图片丢失&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;更换主题为Next&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/theme-Next.webp&#34; data-gallery=&#34;post-第一篇博客&#34; data-description=&#34;Hexo NexT 主题下的博客首页&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/theme-Next.webp&#34; alt=&#34;Hexo NexT 主题下的博客首页&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;ul&gt;
+&lt;li&gt;将博客迁移到hugo，主题更换为&lt;a href=&#34;https://stack.jimmycai.com/&#34;&gt;stack&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
     <item>

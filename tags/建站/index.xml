@@ -12,14 +12,60 @@
     <generator>Hugo</generator>
     <language>zh-CN</language>
     <copyright>2026 一条闲鱼</copyright>
-    <lastBuildDate>Fri, 11 Nov 2022 10:34:55 +0800</lastBuildDate>
     <atom:link href="https://lesx.top/tags/%E5%BB%BA%E7%AB%99/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>第一篇博客</title>
-      <link>https://lesx.top/p/hello-blog/</link>
-      <pubDate>Fri, 11 Nov 2022 10:34:55 +0800</pubDate>
-      <guid>https://lesx.top/p/hello-blog/</guid>
-      <description>想搭一个自己的博客</description>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: &amp;ldquo;第一篇博客&amp;rdquo;
+date: 2022-11-11T10:34:55+08:00
+slug: &amp;ldquo;hello blog&amp;rdquo;
+cover:
+image: &amp;ldquo;/covers/hello-blog.jpg&amp;rdquo;
+alt: &amp;ldquo;第一篇博客&amp;rdquo;
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;生活记录
+summary: &amp;ldquo;想搭一个自己的博客&amp;rdquo;
+tags:&lt;/li&gt;
+&lt;li&gt;博客&lt;/li&gt;
+&lt;li&gt;建站&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;起因&#34;&gt;起因&lt;/h2&gt;
+&lt;p&gt;学校里某日，网上冲浪，偶然发现自己在用的&lt;a href=&#34;https://limestart.cn/&#34;&gt;青柠起始页&lt;/a&gt;作者&lt;a href=&#34;https://maorx.cn/&#34;&gt;毛若昕&lt;/a&gt;的博客逛了一圈,觉得很有意思,然后通过大佬的友链访问了许多大佬的博客,之后就有了自己搭建博客的想法, 但是由于懒惰🙄,一直没有动手.直到放假闲来无事,开始动手搭建自己的博客&lt;/p&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/1.png&#34; data-gallery=&#34;post-第一篇博客&#34; data-description=&#34;初版个人主页首屏「静水流深」&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/1.png&#34; alt=&#34;初版个人主页首屏「静水流深」&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;方案参考&#34;&gt;方案参考&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;视频教程&lt;/strong&gt;
+&lt;a href=&#34;https://www.bilibili.com/video/BV1qD4y1z783/?spm_id_from=333.337.search-card.all.click&amp;amp;vd_source=258020edca69c60087ab3235f74cfbbe&#34;&gt;爱扑bug的熊&lt;/a&gt; 和&lt;a href=&#34;https://www.bilibili.com/video/BV1G84y1B7NH/?spm_id_from=333.788&amp;amp;vd_source=258020edca69c60087ab3235f74cfbbe&#34;&gt;–Fomalhaut&lt;/a&gt;两位up主的视频&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;图文教程&lt;/strong&gt;
+其中&lt;strong&gt;hexo+github&lt;/strong&gt;部署步骤的图文教程参考&lt;a href=&#34;https://www.fomal.cc/posts/e593433d.html&#34;&gt;–Fomalhaut的博客&lt;/a&gt;
+netlify建站参考&lt;a href=&#34;https://blog.cuijiacai.com/blog-building/&#34;&gt;爱扑bug的熊的博客&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;效果图展示&#34;&gt;效果图展示&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;使用主题&lt;a href=&#34;https://github.com/theme-nexmoe/hexo-theme-nexmoe&#34;&gt;Nexmoe&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;图片丢失&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;更换主题为Next&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/theme-Next.webp&#34; data-gallery=&#34;post-第一篇博客&#34; data-description=&#34;Hexo NexT 主题下的博客首页&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/theme-Next.webp&#34; alt=&#34;Hexo NexT 主题下的博客首页&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;ul&gt;
+&lt;li&gt;将博客迁移到hugo，主题更换为&lt;a href=&#34;https://stack.jimmycai.com/&#34;&gt;stack&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

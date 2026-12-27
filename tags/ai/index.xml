@@ -12,14 +12,51 @@
     <generator>Hugo</generator>
     <language>zh-CN</language>
     <copyright>2026 一条闲鱼</copyright>
-    <lastBuildDate>Tue, 12 Aug 2025 22:29:12 +0800</lastBuildDate>
     <atom:link href="https://lesx.top/tags/ai/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>利用Gemini实现pot-App插件开发</title>
-      <link>https://lesx.top/p/c6ded1a6/</link>
-      <pubDate>Tue, 12 Aug 2025 22:29:12 +0800</pubDate>
-      <guid>https://lesx.top/p/c6ded1a6/</guid>
-      <description>借 Gemini 给 Pot 写个生词本插件，把划词翻译的生词直接导进墨墨背单词。</description>
+      <title></title>
+      <link>https://lesx.top/p/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lesx.top/p/</guid>
+      <description>&lt;p&gt;title: 利用Gemini实现pot-App插件开发
+slug: c6ded1a6
+cover:
+image: &amp;ldquo;/covers/c6ded1a6.jpg&amp;rdquo;
+alt: &amp;ldquo;利用Gemini实现pot-App插件开发&amp;rdquo;
+date: 2025-08-12T22:29:12+08:00
+draft: false
+categories:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;技术
+summary: &amp;ldquo;借 Gemini 给 Pot 写个生词本插件，把划词翻译的生词直接导进墨墨背单词。&amp;rdquo;
+tags:&lt;/li&gt;
+&lt;li&gt;Pot-App&lt;/li&gt;
+&lt;li&gt;插件开发&lt;/li&gt;
+&lt;li&gt;AI&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;p&gt;测试功能后本想把插件提交到官方插件仓库的，提交的时候才发现早有人实现这个功能了，只是作者还没处理合并请求🤣，在这里记录下这次开发&lt;del&gt;调教AI&lt;/del&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;pot-app&#34;&gt;Pot-app&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;https://pot-app.com/&#34;&gt;Pot&lt;/a&gt;是一个带有OCR功能的跨平台划词翻译软件，并且内置有插件系统，有丰富的官方插件，还可以自己开发插件，基本满足了我对翻译软件的需求。
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/20250816203934792.webp&#34; data-gallery=&#34;post-利用Gemini实现pot-App插件开发&#34; data-description=&#34;Pot 应用的服务设置界面&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/20250816203934792.webp&#34; alt=&#34;Pot 应用的服务设置界面&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;h2 id=&#34;开发&#34;&gt;&lt;del&gt;开发&lt;/del&gt;&lt;/h2&gt;
+&lt;p&gt;我平时使用&lt;a href=&#34;https://www.maimemo.com/&#34;&gt;墨墨背单词&lt;/a&gt;(以下简称墨墨)，在墨墨设置看见开放了API，于是想到写一个插件将Pot翻译的生词导入墨墨复习，翻看了Pot插件仓库提供的&lt;a href=&#34;https://github.com/pot-app/pot-app-collection-plugin-template&#34;&gt;生词本插件模板&lt;/a&gt;，插件结构比较简单&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;├── pot-app-collection-plugin-template
+│   ├── info.json
+│   └── main.js
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;虽然不懂JavaScript,还好有AI，直接把需求喂给AI，然后调教了几轮，很快就实现了功能，中途参考了&lt;a href=&#34;https://github.com/chriscurrycc/bob-plugin-maimemo-notebook&#34;&gt;bob-plugin-maimemo-notebook&lt;/a&gt;，最终实现的效果:
+&lt;figure class=&#34;post-figure&#34;&gt;
+  &lt;a class=&#34;post-figure-link glightbox&#34; href=&#34;https://r2-img.lesx.top/20250816221019200.webp&#34; data-gallery=&#34;post-利用Gemini实现pot-App插件开发&#34; data-description=&#34;Pot 的墨墨生词本插件设置面板&#34; data-type=&#34;image&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; aria-label=&#34;查看大图&#34;&gt;
+    &lt;img src=&#34;https://r2-img.lesx.top/20250816221019200.webp&#34; alt=&#34;Pot 的墨墨生词本插件设置面板&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+  &lt;/a&gt;
+&lt;/figure&gt;
+&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
