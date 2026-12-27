@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>建站 on 一条闲鱼</title>
+    <link>https://lesx.top/tags/%E5%BB%BA%E7%AB%99/</link>
+    <description>Recent content in 建站 on 一条闲鱼</description>
+    <image>
+      <title>一条闲鱼</title>
+      <url>https://lesx.top/images/papermod-cover.png</url>
+      <link>https://lesx.top/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <copyright>2026 一条闲鱼</copyright>
+    <lastBuildDate>Fri, 11 Nov 2022 10:34:55 +0800</lastBuildDate>
+    <atom:link href="https://lesx.top/tags/%E5%BB%BA%E7%AB%99/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>第一篇博客</title>
+      <link>https://lesx.top/p/hello-blog/</link>
+      <pubDate>Fri, 11 Nov 2022 10:34:55 +0800</pubDate>
+      <guid>https://lesx.top/p/hello-blog/</guid>
+      <description>想搭一个自己的博客</description>
+    </item>
+  </channel>
+</rss>

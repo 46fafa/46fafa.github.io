@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>插件开发 on 一条闲鱼</title>
+    <link>https://lesx.top/tags/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91/</link>
+    <description>Recent content in 插件开发 on 一条闲鱼</description>
+    <image>
+      <title>一条闲鱼</title>
+      <url>https://lesx.top/images/papermod-cover.png</url>
+      <link>https://lesx.top/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <copyright>2026 一条闲鱼</copyright>
+    <lastBuildDate>Tue, 12 Aug 2025 22:29:12 +0800</lastBuildDate>
+    <atom:link href="https://lesx.top/tags/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>利用Gemini实现pot-App插件开发</title>
+      <link>https://lesx.top/p/c6ded1a6/</link>
+      <pubDate>Tue, 12 Aug 2025 22:29:12 +0800</pubDate>
+      <guid>https://lesx.top/p/c6ded1a6/</guid>
+      <description>借 Gemini 给 Pot 写个生词本插件，把划词翻译的生词直接导进墨墨背单词。</description>
+    </item>
+  </channel>
+</rss>
